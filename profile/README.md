@@ -6,4 +6,9 @@
 
 **MySQL · PostgreSQL · SQLite · SQL Server · ClickHouse**
 
+### Agent plugins · 智能体插件
+
+- [DeepSeek Harness](https://github.com/longkeyy/sqlx-mcp-server/tree/main/plugins/dsh) — Connect a DSH profile with a scoped access token. 使用限定数据库范围的令牌连接 DSH。
+- [Orca](https://github.com/longkeyy/sqlx-mcp-server/tree/main/plugins/orca) — Sign in with OAuth and choose which workspaces can use the server. 通过 OAuth 登录，按工作区启用数据库工具。
+
 [Quick start · 快速开始](https://github.com/longkeyy/sqlx-mcp-server#quick-start)　▸　[Downloads · 下载](https://github.com/longkeyy/sqlx-mcp-server/releases/latest)　▸　[Access control · 访问控制](https://github.com/longkeyy/sqlx-mcp-server#authentication)　▸　[Issues · 问题反馈](https://github.com/longkeyy/sqlx-mcp-server/issues)
